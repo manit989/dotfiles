@@ -1,0 +1,2 @@
+#!/bin/sh
+grim -g "$(slurp -p)" -t ppm - | magick - -format '%[pixel:p{0,0}]' txt:- | awk '{print $(NF-1)}' | tail -n 1 | wl-copy
