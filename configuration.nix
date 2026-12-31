@@ -360,7 +360,6 @@
   ffmpeg
 	tor
 	yt-dlp
-  nchat
   telegram-desktop
 	ncmpcpp
   rmpc
